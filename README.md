@@ -1,2 +1,22 @@
 # shitpost-esolang
 shitpost is a modified version of the BrainFuck esolang with added operators and a stack system.
+
+Operators
+## Operators & Syntax
+
+| Operator | Category | Description |
+| :--- | :--- | :--- |
+| `>` | Tape | Move the memory pointer one cell to the right |
+| `<` | Tape | Move the memory pointer one cell to the left |
+| `+` | Math | Increment the current cell by `1` |
+| `-` | Math | Decrement the current cell by `1` |
+| `*` | Math | Multiply the current cell by `2` |
+| `!` | Math | Reset the current cell to `0` |
+| `@` | Stack | Push the current cell's value onto the stack |
+| `#` | Stack | Pop the top value off the stack into the current cell |
+| `,` | I/O | Read one ASCII character from user input (`? `) into the current cell |
+| `.` | I/O | Output the current cell as an ASCII character |
+| `;` | I/O | Read a raw integer from user input (`# `) into the current cell |
+| `:` | I/O | Output the current cell as a raw integer |
+| `[` | Control Flow | Jump past the matching `]` if the current cell is `0` |
+| `]` | Control Flow | Jump back to the matching `[` if the current cell is not `0` |
