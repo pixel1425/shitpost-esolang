@@ -18,5 +18,7 @@ Operators
 | `.` | I/O | Output the current cell as an ASCII character |
 | `;` | I/O | Read a raw integer from user input (`# `) into the current cell |
 | `:` | I/O | Output the current cell as a raw integer |
-| `[` | Control Flow | Jump past the matching `]` if the current cell is `0` |
-| `]` | Control Flow | Jump back to the matching `[` if the current cell is not `0` |
+| `[` | Loops | Jump past the matching `]` if the current cell is `0` |
+| `]` | Loops | Jump back to the matching `[` if the current cell is not `0` |
+
+ALSO NOTE: In the .sp file, newlines and spaces are IGNORED. Also, if you want a comment in your code, start it with `$ ` instead of `# ` because `#` is an operator.
