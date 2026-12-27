@@ -29,3 +29,5 @@ ALSO NOTE: In the `.sp` file, newlines and spaces are IGNORED. Also, if you want
 ## Usage
 
 Run shitpost.py from the command line with `python shitpost.py <your program.sp>`. Alternatively you can leave the file argument out and instead input the filename at the `file? ` prompt.
+
+NOTE: shitpost-legacy.py is the old version before file loading, it requires you to input your code as a string by typing or pasting it in. Run it with `python shitpost-legacy.py`
