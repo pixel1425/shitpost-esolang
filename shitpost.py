@@ -1,16 +1,7 @@
-import sys
-
-filename = sys.argv[1] if len(sys.argv) > 1 else input("file? ")
-code = ""
-
-with open(filename, "r") as file:
-    for line in file:
-        clean_line = line.split("$")[0].strip()
-        code += clean_line
-
 pointer = 0
 codepointer = 0
 tape = [0] * 64
+code = input("code? ")
 stack = []
 print("interpreter output:")
 
