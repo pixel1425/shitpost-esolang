@@ -28,4 +28,4 @@ ALSO NOTE: In the `.sp` file, newlines and spaces are IGNORED. Also, if you want
 
 ## Usage
 
-Run shitpost.py from the command line with `python shitpost.py \<your program.sp>`. Alternatively you can leave the file argument out and instead input the filename at the `file? ` prompt.
+Run shitpost.py from the command line with `python shitpost.py <your program.sp>`. Alternatively you can leave the file argument out and instead input the filename at the `file? ` prompt.
