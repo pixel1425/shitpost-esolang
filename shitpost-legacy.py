@@ -24,16 +24,22 @@ def parse():
             tape[pointer] = ord(input("? "))
         if(code[codepointer] == "["):
             if tape[pointer] == 0:
-                while not code[codepointer] == "]":
+                depth = 1
+                while depth > 0:
                     codepointer += 1
-            else:
-                pass
+                    if code[codepointer] == "[":
+                        depth += 1
+                    elif code[codepointer] == "]":
+                        depth -= 1
         if(code[codepointer] == "]"):
             if not tape[pointer] == 0:
-                while not code[codepointer] == "[":
+                depth = 1
+                while depth > 0:
                     codepointer -= 1
-            else:
-                pass
+                    if code[codepointer] == "]":
+                        depth += 1
+                    elif code[codepointer] == "[":
+                        depth -= 1
         if(code[codepointer] == ":"):
             print(tape[pointer])
         if(code[codepointer] == ";"):
